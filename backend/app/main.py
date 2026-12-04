@@ -5,7 +5,18 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.database import init_db
 from app.routes import auth, flights, analytics, live_flights
 app=FastAPI(title='Airlytics API',version='2.0.0',description='Airfare intelligence platform. Live fare search uses Ignav; flight status uses Aviationstack. CPI data is imported from official MoSPI publications.')
-app.add_middleware(CORSMiddleware,allow_origins=['https://airlytics-ebon.vercel.app','http://127.0.0.1:5173'],allow_credentials=True,allow_methods=['*'],allow_headers=['*'])
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "https://airlytics-ebon.vercel.app",
+        "https://airlytics-arlvrc7iv-kanchan-projects.vercel.app",
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 @app.on_event('startup')
 def startup(): init_db()
 @app.get('/')
