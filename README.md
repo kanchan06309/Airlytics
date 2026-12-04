@@ -11,10 +11,6 @@ The project aims to explore how airfare fluctuations can be monitored systematic
 
 ## 📌 Problem Statement
 
-**Smart India Hackathon – Problem Statement #56**
-
-**Organization:** Ministry of Statistics and Programme Implementation (MoSPI)
-
 Airfare prices fluctuate frequently due to demand, seasonality, route popularity, airline pricing strategies and booking periods.
 
 However, systematically monitoring these variations and understanding their contribution to overall transportation inflation presents a significant data-analysis challenge.
@@ -339,26 +335,6 @@ Website: https://mospi.gov.in/
 CPI Data Portal:
 
 https://esankhyiki.mospi.gov.in/
-
----
-
-## 📈 Current Implementation Status
-
-| Feature | Status |
-|---|---|
-| Landing page | Implemented |
-| User authentication | Implemented |
-| Dashboard | Implemented |
-| Aviationstack integration | Integrated |
-| Ignav integration | Integrated |
-| Airport visualization | Implemented |
-| Interactive map | Implemented |
-| Airfare observations | Implemented |
-| Airfare Price Index | Implemented |
-| MoSPI CPI CSV import | Implemented |
-| Historical CPI visualization | Implemented |
-| Official CPI expenditure weight integration | Pending |
-| Automated scheduled fare collection | Planned |
 
 ---
 
